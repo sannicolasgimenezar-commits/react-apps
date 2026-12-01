@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { fechaLocal, pesos, useGuardado } from '../comun/montar'
-import { SERVICIOS, hora, horariosLibres, reservar } from './logica'
+import { SERVICIOS, hora, horariosLibres, primerDiaLibre, reservar } from './logica'
 
 const momento = () => {
   const d = new Date()
@@ -11,7 +11,7 @@ const corta = (f) => f.split('-').reverse().join('/')
 export default function App() {
   const [turnos, setTurnos, fallo] = useGuardado('turnos-v1', [], Array.isArray)
   const [servicio, setServicio] = useState('corte')
-  const [fecha, setFecha] = useState(() => momento().fecha)
+  const [fecha, setFecha] = useState(() => primerDiaLibre(SERVICIOS[0].minutos, turnos, momento()))
   const [inicio, setInicio] = useState(null)
   const [cliente, setCliente] = useState('')
   const [mensaje, setMensaje] = useState('')

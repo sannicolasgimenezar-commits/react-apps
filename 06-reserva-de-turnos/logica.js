@@ -27,6 +27,17 @@ export function horariosLibres(fecha, minutos, turnos, ahora) {
   return libres
 }
 
+// Primer día, desde hoy, con al menos un horario libre: evita abrir la pantalla en un día sin turnos.
+export function primerDiaLibre(minutos, turnos, ahora) {
+  const d = new Date(`${ahora.fecha}T00:00:00Z`)
+  for (let i = 0; i < 60; i++) {
+    const fecha = d.toISOString().slice(0, 10)
+    if (horariosLibres(fecha, minutos, turnos, ahora).length) return fecha
+    d.setUTCDate(d.getUTCDate() + 1)
+  }
+  return ahora.fecha
+}
+
 // Vuelve a controlar la disponibilidad al confirmar: otra pestaña pudo tomar el horario.
 export function reservar(turnos, { id, fecha, servicio, inicio, cliente }, ahora) {
   const s = SERVICIOS.find((x) => x.id === servicio)

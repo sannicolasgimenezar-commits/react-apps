@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'vitest'
-import { hora, horariosLibres, reservar } from '../06-reserva-de-turnos/logica'
+import { hora, horariosLibres, primerDiaLibre, reservar } from '../06-reserva-de-turnos/logica'
 
 const ahora = { fecha: '2026-03-02', minutos: 0 } // lunes
 const turno = { id: 'a', fecha: '2026-03-02', servicio: 'corte', inicio: 630, cliente: 'Ana' }
@@ -25,6 +25,11 @@ describe('turnos', () => {
     expect(libres).toContain(600) // termina justo cuando empieza el otro
     expect(libres).toContain(660) // empieza justo cuando termina
     expect(libres.some((m) => m > 600 && m < 660)).toBe(false)
+  })
+
+  test('propone el primer día con lugar', () => {
+    expect(primerDiaLibre(30, [], { fecha: '2026-03-07', minutos: 1400 })).toBe('2026-03-09') // sábado a la noche
+    expect(primerDiaLibre(30, [], ahora)).toBe('2026-03-02')
   })
 
   test('no permite reservar dos veces ni sin nombre', () => {
