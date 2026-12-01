@@ -1,0 +1,21 @@
+body { background: #fffdf6; color: #23301a; }
+main { max-width: 1100px; margin: auto; padding: 8px 16px 40px; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; border-bottom: 4px solid #55752f; padding-bottom: 12px; }
+h1 { margin: 0; font-family: Georgia, serif; font-size: clamp(1.7rem, 6vw, 2.6rem); }
+header a { background: #55752f; color: #fff; padding: 8px 14px; border-radius: 99px; text-decoration: none; }
+.filtros { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+.filtros label { display: grid; gap: 4px; font-size: .9rem; flex: 1 1 160px; }
+input, select { padding: 8px; border: 1px solid #a7b595; border-radius: 6px; background: #fff; min-width: 0; }
+.cuerpo { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; align-items: start; }
+@media (max-width: 760px) { .cuerpo { grid-template-columns: minmax(0, 1fr); } }
+.productos { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; }
+.productos li { background: #fff; border: 1px solid #dde4d2; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; }
+.productos h2 { font-size: 1rem; flex: 1; }
+.dibujo { font-size: 3.4rem; text-align: center; background: #f1f5e8; border-radius: 10px; }
+button { background: #e8a317; border: 0; border-radius: 8px; padding: 9px 12px; font-weight: 700; }
+aside { background: #f1f5e8; border-radius: 14px; padding: 16px; position: sticky; top: 12px; }
+.linea { display: grid; grid-template-columns: 1fr 62px; gap: 4px 8px; padding: 8px 0; border-bottom: 1px solid #cfd9bf; }
+.linea b { grid-column: 1 / -1; text-align: right; }
+dl { display: grid; grid-template-columns: 1fr auto; gap: 6px; }
+dd { margin: 0; font-weight: 700; text-align: right; }
+@media (max-width: 760px) { aside { position: static; } }
