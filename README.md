@@ -1,6 +1,6 @@
 # Aplicaciones en React
 
-Seis aplicaciones independientes con React y Vite, en un mismo repositorio.
+Siete aplicaciones independientes con React y Vite, en un mismo repositorio.
 
 **[Ver las demos](https://sannicolasgimenezar-commits.github.io/react-apps/)**
 
@@ -12,6 +12,7 @@ Seis aplicaciones independientes con React y Vite, en un mismo repositorio.
 | [Editor Markdown](09-editor-markdown) | Escribir con vista previa | Analizador propio que genera un árbol, sin `innerHTML`; filtro de enlaces |
 | [Panel de ventas](10-panel-de-ventas) | Leer ventas de un vistazo | Gráficos SVG, comparación con el período anterior, tabla ordenable |
 | [Repaso](11-tarjetas-de-estudio) | Estudiar y recordar | Repetición espaciada basada en SM-2 |
+| [Independencia financiera](12-independencia-financiera) | Probar si el ahorro alcanza para retirarse | Monte Carlo con semilla reproducible, bandas por percentiles, gráfico SVG con alternativa en tabla |
 
 ## Cómo se organiza cada una
 
