@@ -1,0 +1,39 @@
+body { background: #fbfaf7; color: #1c1917; }
+main { max-width: 760px; margin: auto; padding: 8px 16px 56px; }
+h1 { font-size: clamp(2.2rem, 9vw, 3.4rem); letter-spacing: -.02em; }
+h2 { font-size: 1.15rem; margin: 0 0 10px; }
+section { margin-top: 28px; padding-top: 18px; border-top: 2px solid #1c1917; }
+.intro, .ayuda { color: #57534e; }
+.ayuda { font-size: .85rem; margin: 8px 0 0; }
+label { display: block; font-size: .9rem; font-weight: 600; }
+input, select { display: block; width: 100%; margin-top: 4px; padding: 9px 10px; border: 1.5px solid #78716c; border-radius: 6px; background: #fff; font-weight: 400; }
+input[aria-invalid='true'] { border-color: #b91c1c; border-width: 2px; }
+.nuevo { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
+.nuevo label:first-child { grid-column: 1 / -1; }
+.nuevo button { justify-self: start; }
+button { border: 2px solid #0f766e; background: #0f766e; color: #fff; border-radius: 6px; padding: 9px 14px; font-weight: 700; }
+button.plano { background: transparent; color: #0f766e; }
+button.peligro { background: #b91c1c; border-color: #b91c1c; }
+button[aria-pressed='true'] { background: #0f766e; color: #fff; }
+.barra { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+.archivo { flex: 1 1 260px; }
+.archivo input { padding: 7px; }
+.aviso { background: #ecfdf5; border-left: 5px solid #0f766e; padding: 8px 12px; margin: 12px 0 0; }
+.aviso[hidden] { display: none; }
+.error { color: #b91c1c; font-weight: 600; margin: 8px 0 0; }
+.filtros { display: grid; gap: 12px; grid-template-columns: 2fr 1fr; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.chips button { padding: 4px 10px; font-weight: 600; font-size: .85rem; background: #fff; color: #0f766e; border-width: 1.5px; border-radius: 999px; }
+.chips button[aria-pressed='true'] { background: #0f766e; color: #fff; }
+.chips span { opacity: .75; }
+.cuenta { color: #57534e; font-size: .9rem; }
+.lista { list-style: none; padding: 0; margin: 0 0 16px; }
+.lista li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid #d6d3d1; }
+.lista a { font-weight: 700; color: #115e59; overflow-wrap: anywhere; }
+.origen { margin: 2px 0 0; font-size: .82rem; color: #57534e; overflow-wrap: anywhere; }
+.etiquetas { margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.etiquetas span { font-size: .75rem; background: #e7e5e4; border-radius: 4px; padding: 1px 7px; }
+.acciones { display: flex; gap: 6px; align-items: flex-start; flex-shrink: 0; }
+.edicion { display: grid; gap: 10px; width: 100%; }
+.vacio { color: #57534e; padding: 12px 0; }
+@media (max-width: 560px) { .nuevo, .filtros { grid-template-columns: 1fr; } .lista li { flex-direction: column; } }
